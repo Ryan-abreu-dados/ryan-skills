@@ -42,6 +42,12 @@ scripts/install.sh       copia as skills para ~/.claude/skills
 AGENTS.md                instruções para um agente instalar
 ```
 
+## Outro plugin meu, em repositório próprio
+
+- [`prova-real`](https://github.com/Ryan-abreu-dados/prova-real) (MIT): entrevista você sobre uma ideia de startup, cobra provas e dá um
+  veredito (pare, valide antes ou construa o mínimo). Duas skills: `validar` e `plano`. Instalação:
+  `/plugin marketplace add Ryan-abreu-dados/prova-real`.
+
 ## Skills de outras pessoas que eu uso
 
 - [`video-lesson`](https://ganeko.dev/skills/video-lesson), do Yudi Ganeko (MIT): vídeo narrado e animado de
